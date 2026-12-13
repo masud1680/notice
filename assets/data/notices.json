@@ -1,0 +1,137 @@
+{
+  "server_time": "2026-12-11T10:30:00+06:00",
+  "notices": [
+    {
+      "id": "n_001",
+      "category": "classes",
+      "title_en": "Class rescheduled",
+      "title_bn": "ক্লাসের সময় পরিবর্তন",
+      "body_en": "Tomorrow’s Mathematics live class has been rescheduled from 10:00 AM to 4:00 PM due to an academic faculty meeting. Please join on time using the regular classroom link.",
+      "body_bn": "একাডেমিক ফ্যাকাল্টি সভার কারণে আগামীকালের গণিত লাইভ ক্লাস সকাল ১০:০০ টার পরিবর্তে বিকাল ৪:০০ টায় অনুষ্ঠিত হবে। অনুগ্রহ করে নিয়মিত ক্লাসরুম লিংকের মাধ্যমে সময়মতো যোগ দিন।",
+      "attachment_url": "https://example.com/notices/n_001-updated-routine.pdf",
+      "published_at": "09:45:00",
+      "is_read": false
+    },
+    {
+      "id": "n_002",
+      "category": "general",
+      "title_en": "Holiday notice",
+      "title_bn": "ছুটির বিজ্ঞপ্তি",
+      "body_en": "All regular classes and administrative offices will remain closed this Thursday on account of a public holiday. Online support will resume on Saturday morning.",
+      "body_bn": "সরকারি ছুটির কারণে আগামী বৃহস্পতিবার সকল নিয়মিত ক্লাস ও প্রশাসনিক কার্যক্রম বন্ধ থাকবে। শনিবার সকাল থেকে অনলাইন সাপোর্ট পুনরায় চালু হবে।",
+      "attachment_url": null,
+      "published_at": "08:15:00",
+      "is_read": false
+    },
+    {
+      "id": "n_003",
+      "category": "exams",
+      "title_en": "Exam reminder",
+      "title_bn": "পরীক্ষার অনুস্মারক",
+      "body_en": "The Mid-Term Model Test begins next Sunday at 9:30 AM. Students must bring their admit card and arrive at the exam hall at least 20 minutes early.",
+      "body_bn": "আগামী রবিবার সকাল ৯:৩০ মিনিটে মিড-টার্ম মডেল টেস্ট শুরু হবে। শিক্ষার্থীদের অবশ্যই প্রবেশপত্র সঙ্গে আনতে হবে এবং পরীক্ষার অন্তত ২০ মিনিট আগে হলে উপস্থিত থাকতে হবে।",
+      "attachment_url": "https://example.com/notices/n_003-exam-guidelines.pdf",
+      "published_at": "06:20:00",
+      "is_read": false
+    },
+    {
+      "id": "n_004",
+      "category": "general",
+      "title_en": "App update available",
+      "title_bn": "অ্যাপের নতুন সংস্করণ এসেছে",
+      "body_en": "A new version of the Notice 101 mobile app is now available with faster notice loading, offline caching, and improved Bangla font rendering. Please update from the app store.",
+      "body_bn": "Notice 101 মোবাইল অ্যাপের নতুন সংস্করণ এখন পাওয়া যাচ্ছে, যেখানে দ্রুত নোটিশ লোডিং, অফলাইন ক্যাশিং এবং উন্নত বাংলা ফন্ট যুক্ত করা হয়েছে। অনুগ্রহ করে অ্যাপ স্টোর থেকে আপডেট করে নিন।",
+      "attachment_url": null,
+      "published_at": "2026-12-10T17:26:00+06:00",
+      "is_read": false
+    },
+    {
+      "id": "n_005",
+      "category": "classes",
+      "title_en": "Live class recording available",
+      "title_bn": "লাইভ ক্লাসের রেকর্ডিং পাওয়া যাচ্ছে",
+      "body_en": "The full HD recording and lecture slides for yesterday’s Physics Chapter 4 live session have been uploaded to the student portal.",
+      "body_bn": "গতকালের পদার্থবিজ্ঞান অধ্যায় ৪-এর লাইভ ক্লাসের সম্পূর্ণ এইচডি রেকর্ডিং এবং লেকচার স্লাইড স্টুডেন্ট পোর্টালে আপলোড করা হয়েছে।",
+      "attachment_url": "https://example.com/notices/n_005-physics-ch4-slides.pdf",
+      "published_at": "2026-12-09T17:26:29+06:00",
+      "is_read": true
+    },
+    {
+      "id": "n_006",
+      "category": "exams",
+      "title_en": "Practical exam schedule published",
+      "title_bn": "ব্যবহারিক পরীক্ষার সময়সূচি প্রকাশিত",
+      "body_en": "The laboratory practical exam timetable for Science batch students has been finalized. Check your roll-number group and lab room assignment in the attached schedule.",
+      "body_bn": "বিজ্ঞান বিভাগের শিক্ষার্থীদের ল্যাবরেটরি ব্যবহারিক পরীক্ষার সময়সূচি চূড়ান্ত করা হয়েছে। সংযুক্ত সময়সূচিতে আপনার রোল নম্বর অনুযায়ী গ্রুপ ও ল্যাব কক্ষ দেখে নিন।",
+      "attachment_url": "https://example.com/notices/n_006-practical-schedule.pdf",
+      "published_at": "2026-12-08T15:10:00+06:00",
+      "is_read": false
+    },
+    {
+      "id": "n_007",
+      "category": "classes",
+      "title_en": "Extra doubt-clearing session on Friday",
+      "title_bn": "শুক্রবার অতিরিক্ত ডাউট-ক্লিয়ারিং ক্লাস",
+      "body_en": "An optional Chemistry problem-solving and Q&A session will be held this Friday from 3:00 PM to 4:30 PM. Submit your questions in advance.",
+      "body_bn": "আগামী শুক্রবার বিকাল ৩:০০ টা থেকে ৪:৩০ টা পর্যন্ত রসায়নের একটি ঐচ্ছিক প্রশ্নোত্তর ও সমস্যা সমাধান ক্লাস অনুষ্ঠিত হবে। অনুগ্রহ করে আগে থেকেই প্রশ্ন জমা দিন।",
+      "attachment_url": null,
+      "published_at": "2026-12-07T11:00:00+06:00",
+      "is_read": false
+    },
+    {
+      "id": "n_008",
+      "category": "general",
+      "title_en": "Parent-teacher meeting invitation",
+      "title_bn": "অভিভাবক-শিক্ষক সভার আমন্ত্রণ",
+      "body_en": "The quarterly parent-teacher review meeting will take place next Saturday between 10:00 AM and 1:00 PM to discuss student attendance and academic progress.",
+      "body_bn": "শিক্ষার্থীদের উপস্থিতি ও একাডেমিক অগ্রগতি নিয়ে আলোচনার জন্য আগামী শনিবার সকাল ১০:০০ টা থেকে দুপুর ১:০০ টা পর্যন্ত ত্রৈমাসিক অভিভাবক-শিক্ষক সভা অনুষ্ঠিত হবে।",
+      "attachment_url": null,
+      "published_at": "2026-12-06T14:20:00+06:00",
+      "is_read": true
+    },
+    {
+      "id": "n_009",
+      "category": "exams",
+      "title_en": "Admit card collection deadline",
+      "title_bn": "প্রবেশপত্র সংগ্রহের শেষ সময়",
+      "body_en": "Students who have not yet collected their Half-Yearly Examination admit cards must collect them from the academic office by Wednesday 4:00 PM.",
+      "body_bn": "যেসব শিক্ষার্থী এখনো অর্ধ-বার্ষিক পরীক্ষার প্রবেশপত্র সংগ্রহ করেনি, তাদের আগামী বুধবার বিকাল ৪:০০ টার মধ্যে একাডেমিক অফিস থেকে তা সংগ্রহ করতে হবে।",
+      "attachment_url": null,
+      "published_at": "2026-12-05T16:45:00+06:00",
+      "is_read": false
+    },
+    {
+      "id": "n_010",
+      "category": "classes",
+      "title_en": "Assignment submission deadline extended",
+      "title_bn": "অ্যাসাইনমেন্ট জমার সময়সীমা বৃদ্ধি",
+      "body_en": "The submission deadline for the English Composition assignment has been extended by 48 hours until Monday 11:59 PM.",
+      "body_bn": "ইংরেজি রচনা অ্যাসাইনমেন্ট জমা দেওয়ার শেষ সময় ৪৮ ঘণ্টা বাড়িয়ে আগামী সোমবার রাত ১১:৫৯ মিনিট পর্যন্ত নির্ধারণ করা হয়েছে।",
+      "attachment_url": null,
+      "published_at": "2026-12-04T12:30:00+06:00",
+      "is_read": true
+    },
+    {
+      "id": "n_011",
+      "category": "general",
+      "title_en": "Library book return reminder",
+      "title_bn": "লাইব্রেরির বই ফেরত দেওয়ার অনুস্মারক",
+      "body_en": "Please return all borrowed reference books to the central library before the end of this month to avoid late fees and ensure availability for other students.",
+      "body_bn": "বিলম্ব ফি এড়াতে এবং অন্য শিক্ষার্থীদের সুবিধার্থে এই মাসের শেষের আগে কেন্দ্রীয় লাইব্রেরি থেকে নেওয়া সকল রেফারেন্স বই ফেরত দেওয়ার অনুরোধ করা হচ্ছে।",
+      "attachment_url": null,
+      "published_at": "2026-12-03T10:15:00+06:00",
+      "is_read": false
+    },
+    {
+      "id": "n_012",
+      "category": "exams",
+      "title_en": "Term-end result publication notice",
+      "title_bn": "টার্ম-এন্ড ফলাফল প্রকাশের বিজ্ঞপ্তি",
+      "body_en": "Results for the recent Weekly Assessment Series are now published. Students can view their subject-wise marksheet and rank card from the attached portal link.",
+      "body_bn": "সাম্প্রতিক সাপ্তাহিক মূল্যায়ন পরীক্ষার ফলাফল প্রকাশিত হয়েছে। শিক্ষার্থীরা সংযুক্ত পোর্টাল লিংকের মাধ্যমে বিষয়ভিত্তিক নম্বরপত্র ও র‍্যাংক কার্ড দেখতে পারবে।",
+      "attachment_url": "https://example.com/notices/n_012-result-portal.pdf",
+      "published_at": "2026-12-02T09:00:00+06:00",
+      "is_read": false
+    }
+  ]
+}
